@@ -1,0 +1,188 @@
+<header class="navbar sticky top-0 z-[1000] py-6 bg-bg-light/80 backdrop-blur-md border-b border-black/5">
+    <div class="container mx-auto px-8 max-w-6xl flex justify-between items-center">
+        <div class="text-3xl font-bold text-secondary">
+            <span class="text-primary">K</span>osto
+        </div>
+        <nav class="hidden md:flex gap-8">
+            <a href="#features" class="font-medium hover:text-primary transition-colors">Funciones</a>
+            <a href="#how-it-works" class="font-medium hover:text-primary transition-colors">¿Cómo funciona?</a>
+            <a href="#community" class="font-medium hover:text-primary transition-colors">Comunidad</a>
+        </nav>
+        <div class="nav-cta">
+            <a href="#waitlist" class="bg-primary text-white px-7 py-3 rounded-full font-semibold hover:bg-primary-dark transition-all hover:-translate-y-0.5 hover:shadow-lg hover:shadow-primary/30">Próximamente</a>
+        </div>
+    </div>
+</header>
+
+<main>
+    <section class="hero py-20">
+        <div class="container mx-auto px-8 max-w-6xl grid md:grid-cols-2 gap-16 items-center">
+            <div class="hero-content space-y-6">
+                <span class="bg-primary/10 text-primary px-4 py-2 rounded-full font-semibold text-sm inline-block">#AhorraConKosto</span>
+                <h1 class="text-6xl font-bold leading-tight text-secondary">Comprar mejor y <span class="gradient-text">ahorrar más</span> es inteligente</h1>
+                <p class="text-xl text-text-muted max-w-lg">Kosto es la aplicación colaborativa que te ayuda a encontrar los mejores precios reales, optimizar tus rutas y ganar premios por cada factura que escanees.</p>
+                <div class="flex gap-6 pt-4">
+                    <a href="#waitlist" class="bg-primary text-white px-10 py-5 rounded-full font-bold text-lg hover:bg-primary-dark transition-all hover:-translate-y-1 hover:shadow-xl hover:shadow-primary/30">Unirse a la lista</a>
+                    <a href="#features" class="bg-white border-2 border-secondary text-secondary px-10 py-5 rounded-full font-bold text-lg hover:bg-secondary hover:text-white transition-all hover:-translate-y-1">Ver funciones</a>
+                </div>
+                <div class="flex gap-12 pt-8">
+                    <div class="flex flex-col">
+                        <span class="text-3xl font-bold text-secondary">5k+</span>
+                        <span class="text-text-muted text-sm">Usuarios activos</span>
+                    </div>
+                    <div class="flex flex-col">
+                        <span class="text-3xl font-bold text-secondary">10k+</span>
+                        <span class="text-text-muted text-sm">Precios reportados</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image relative">
+                <img src="assets/hero-mockup.png" alt="Kosto App Mockup" class="w-full rounded-3xl animate-float">
+                <div class="glass absolute top-[10%] -left-[10%] px-6 py-4 rounded-2xl flex items-center gap-3 font-semibold text-[#1aae1a]">
+                    <lucide-icon name="trending-down" class="text-[#1aae1a]"></lucide-icon>
+                    <span>¡Ahorraste 15% hoy!</span>
+                </div>
+                <div class="glass absolute bottom-[10%] -right-[10%] px-6 py-4 rounded-2xl flex items-center gap-3 font-semibold text-primary">
+                    <lucide-icon name="shopping-cart" class="text-primary"></lucide-icon>
+                    <span>Lista optimizada</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="features" class="features py-32">
+        <div class="container mx-auto px-8 max-w-6xl">
+            <div class="section-header text-center mb-16 space-y-4">
+                <h2 class="text-5xl font-bold text-secondary">¿Por qué elegir <span class="gradient-text">Kosto</span>?</h2>
+                <p class="text-xl text-text-muted">Todo lo que necesitas para que tu dinero rinda más al hacer el mercado.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Feature Cards -->
+                <div class="bg-white p-10 rounded-3xl transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl shadow-primary/5 group border border-black/5">
+                    <div class="w-16 h-16 bg-primary/10 text-primary rounded-2xl flex items-center justify-center mb-6">
+                        <lucide-icon name="search" size="28" strokeWidth="2.5"></lucide-icon>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">Compara precios reales</h3>
+                    <p class="text-text-muted">Visualiza precios actualizados reportados por personas como tú en supermercados cercanos.</p>
+                </div>
+
+                <div class="bg-primary p-10 rounded-3xl transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl shadow-primary/5 text-white">
+                    <div class="w-16 h-16 bg-white text-primary rounded-2xl flex items-center justify-center mb-6">
+                        <lucide-icon name="list-checks" size="28" strokeWidth="2.5"></lucide-icon>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4 text-white">Lista inteligente</h3>
+                    <p class="text-white/80">Crea tu lista en segundos y descubre automáticamente cuál es el supermercado más económico.</p>
+                </div>
+
+                <div class="bg-white p-10 rounded-3xl transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl shadow-primary/5 border border-black/5">
+                    <div class="w-16 h-16 bg-primary/10 text-primary rounded-2xl flex items-center justify-center mb-6">
+                        <lucide-icon name="map-pin" size="28" strokeWidth="2.5"></lucide-icon>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">Rutas optimizadas</h3>
+                    <p class="text-text-muted">Calculamos la ruta más eficiente considerando precios y distancia para tus compras.</p>
+                </div>
+
+                <div class="bg-white p-10 rounded-3xl transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl shadow-primary/5 border border-black/5">
+                    <div class="w-16 h-16 bg-primary/10 text-primary rounded-2xl flex items-center justify-center mb-6">
+                        <lucide-icon name="gift" size="28" strokeWidth="2.5"></lucide-icon>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">Gana puntos</h3>
+                    <p class="text-text-muted">Escanea tus facturas, acumula puntos y canjéalos por descuentos reales y beneficios.</p>
+                </div>
+
+                <div class="bg-white p-10 rounded-3xl transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl shadow-primary/5 border border-black/5">
+                    <div class="w-16 h-16 bg-primary/10 text-primary rounded-2xl flex items-center justify-center mb-6">
+                        <lucide-icon name="truck" size="28" strokeWidth="2.5"></lucide-icon>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">Delivery con Yummy</h3>
+                    <p class="text-text-muted">Pide tu lista directamente a casa con Yummy Rides con un solo toque.</p>
+                </div>
+
+                <div class="bg-white p-10 rounded-3xl transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl shadow-primary/5 border border-black/5">
+                    <div class="w-16 h-16 bg-primary/10 text-primary rounded-2xl flex items-center justify-center mb-6">
+                        <lucide-icon name="users" size="28" strokeWidth="2.5"></lucide-icon>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">Comunidad Activa</h3>
+                    <p class="text-text-muted">Entre más personas usen Kosto, más preciso y útil se vuelve para todos.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="how-it-works" class="py-32 bg-slate-100">
+        <div class="container mx-auto px-8 max-w-6xl">
+            <div class="section-header text-center mb-20">
+                <h2 class="text-5xl font-bold text-secondary">¿Cómo funciona?</h2>
+                <p class="text-xl text-text-muted mt-4">Ahorrar en Venezuela nunca fue tan tecnológico.</p>
+            </div>
+            <div class="flex flex-col md:flex-row justify-between items-center gap-12">
+                <div class="text-center flex-1 space-y-4">
+                    <div class="text-6xl font-extrabold text-primary/10 mb-[-2rem]">01</div>
+                    <h3 class="text-2xl font-bold text-secondary">Escanea</h3>
+                    <p class="text-text-muted">Sube una foto de tu factura después de comprar.</p>
+                </div>
+                <div class="hidden md:block w-32 h-[2px] bg-primary/30"></div>
+                <div class="text-center flex-1 space-y-4">
+                    <div class="text-6xl font-extrabold text-primary/10 mb-[-2rem]">02</div>
+                    <h3 class="text-2xl font-bold text-secondary">Compara</h3>
+                    <p class="text-text-muted">Kosto actualiza la base de datos para toda la comunidad.</p>
+                </div>
+                <div class="hidden md:block w-32 h-[2px] bg-primary/30"></div>
+                <div class="text-center flex-1 space-y-4">
+                    <div class="text-6xl font-extrabold text-primary/10 mb-[-2rem]">03</div>
+                    <h3 class="text-2xl font-bold text-secondary">Ahorra</h3>
+                    <p class="text-text-muted">Usa la app para encontrar la mejor oferta en tu próxima compra.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-32">
+        <div class="container mx-auto px-8 max-w-6xl">
+            <div class="bg-gradient-to-br from-secondary to-[#1D2D44] p-16 md:p-24 rounded-[3rem] text-center text-white space-y-12">
+                <h2 class="text-5xl font-bold leading-tight">¿Listo para transformar tu forma de comprar?</h2>
+                <p class="text-2xl text-white/80">Únete a la comunidad de Kosto y empieza a ahorrar desde el primer día.</p>
+                <div class="pt-8">
+                    <span class="px-8 py-4 bg-white/10 rounded-full font-medium border border-white/20 text-lg">Próximamente en iOS y Android</span>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer class="py-20 bg-white">
+    <div class="container mx-auto px-8 max-w-6xl grid grid-cols-1 md:grid-cols-4 gap-16 mb-16">
+        <div class="space-y-6">
+            <div class="text-3xl font-bold text-secondary"><span class="text-primary">K</span>osto</div>
+            <p class="text-text-muted leading-relaxed">Compra mejor, ahorra más. La app colaborativa número 1 de Venezuela.</p>
+        </div>
+        <div class="space-y-6">
+            <h4 class="text-lg font-bold">Legal</h4>
+            <ul class="space-y-4">
+                <li><a href="#" class="text-text-muted hover:text-primary transition-colors">Privacidad</a></li>
+                <li><a href="#" class="text-text-muted hover:text-primary transition-colors">Términos</a></li>
+            </ul>
+        </div>
+        <div class="space-y-6">
+            <h4 class="text-lg font-bold">Contacto</h4>
+            <ul class="space-y-4">
+                <li><a href="#" class="text-text-muted hover:text-primary transition-colors">Soporte</a></li>
+                <li><a href="#" class="text-text-muted hover:text-primary transition-colors">Prensa</a></li>
+            </ul>
+        </div>
+        <div class="space-y-6">
+            <h4 class="text-lg font-bold">Síguenos</h4>
+            <div class="flex gap-4">
+                <a href="#" class="w-12 h-12 bg-slate-100 rounded-full flex items-center justify-center text-secondary hover:bg-primary hover:text-white transition-all">
+                    <lucide-icon name="instagram" size="20"></lucide-icon>
+                </a>
+                <a href="#" class="w-12 h-12 bg-slate-100 rounded-full flex items-center justify-center text-secondary hover:bg-primary hover:text-white transition-all">
+                    <lucide-icon name="twitter" size="20"></lucide-icon>
+                </a>
+            </div>
+        </div>
+    </div>
+    <div class="border-t border-slate-100 pt-8 text-center text-text-muted">
+        <p>&copy; 2026 Kosto App. Todos los derechos reservados.</p>
+    </div>
+</footer>
